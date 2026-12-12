@@ -36,7 +36,7 @@
 ```yaml
 name: Lavish Dixit
 role: AI/ML Engineer (Aspiring) · LLM & RAG Systems · Full-Stack Developer
-education: B.Tech CSE (AI & Machine Learning) · VIT Bhopal University · CGPA 8.32/10
+education: B.Tech CSE (AI & Machine Learning) · VIT Bhopal University · CGPA 8.40/10
 focus: 
   - Large Language Model (LLM) applications
   - Retrieval-Augmented Generation (RAG) pipelines
